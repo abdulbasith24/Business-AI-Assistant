@@ -1,0 +1,14 @@
+{
+  "name": "@business-ai/shared-types",
+  "version": "1.0.0",
+  "description": "Shared TypeScript types for Business AI Assistant Platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}
